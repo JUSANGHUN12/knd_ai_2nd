@@ -1,5 +1,5 @@
 # score_processing.py
-score = int(input("위험 점수 (0-100): "))
+score = int(input("위험 점수 (0-101): "))
 # 백분율·등급·텍스트
 percent = float(score)
 grade = score // 20 # 0-19→0급
