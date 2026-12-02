@@ -72,4 +72,5 @@
 
 # print(f"STEP 3: 시각 역순={reversed_time}, 시각 2글자씩={step_two}")
 name = "abc"
-print(name.upper())
+name.upper()
+print(name)
