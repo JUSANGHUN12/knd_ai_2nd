@@ -267,7 +267,7 @@ visitors = {}
 for time, name, act, zone in access_log:
     if act == "입장":
         inside.add(name)
-    elif act == "퇴장":
+    elif act == "퇴장" or name not in inside:
         if name in inside:
             inside.remove(name)
     if name not in paths:
