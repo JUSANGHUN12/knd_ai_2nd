@@ -1,0 +1,51 @@
+{
+  "site": "OO물류센터",
+  "zones": {
+    "A구역": {
+      "name": "지게차 통로",
+      "risk": "상",
+      "min_confidence": 0.8,
+      "max_stay_min": 30,
+      "cameras": [
+        "CAM01",
+        "CAM02"
+      ]
+    },
+    "B구역": {
+      "name": "적재장",
+      "risk": "중",
+      "min_confidence": 0.7,
+      "max_stay_min": 60,
+      "cameras": [
+        "CAM03"
+      ]
+    },
+    "C구역": {
+      "name": "출하장",
+      "risk": "중",
+      "min_confidence": 0.75,
+      "max_stay_min": 45,
+      "cameras": [
+        "CAM04"
+      ]
+    },
+    "D구역": {
+      "name": "충전실",
+      "risk": "상",
+      "min_confidence": 0.85,
+      "max_stay_min": 20,
+      "cameras": [
+        "CAM05",
+        "CAM06"
+      ]
+    }
+  },
+  "alert": {
+    "repeat": 3,
+    "sound": true,
+    "notify": [
+      "안전팀",
+      "현장소장"
+    ]
+  }
+}
