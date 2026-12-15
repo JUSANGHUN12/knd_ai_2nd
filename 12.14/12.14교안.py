@@ -47,18 +47,17 @@
 # print(mixed) # [1. 2.5 3. ] 한 가지 자료형(실수)으로 통일
 # print(np.array([1, "2"])) # 숫자와 문자가 섞이면 전부 문자
 
-import numpy as np
-zone_week = np.array([[3, 1, 4, 2],
-                      [2, 2, 1, 5, 3],
-                      [0, 1, 0, 1, 2]])
+# import numpy as np
+# zone_week = np.array([[3, 1, 4, 2, 0],
+#                       [2, 2, 1, 5, 3],
+#                       [0, 1, 0, 1, 2]])
 
-print(zone_week.shape) # (3, 5) 3행 5열 → (세로, 가로)
-print(zone_week.ndim) # 2 차원 수 = 대괄호 겹 수
-print(zone_week.size) # 15 전체 칸 수 = 3 × 5
-print(zone_week.dtype) # int64 칸에 든 값의 자료형
+# print(zone_week.shape) # (3, 5) 3행 5열 → (세로, 가로)
+# print(zone_week.ndim) # 2 차원 수 = 대괄호 겹 수
+# print(zone_week.size) # 15 전체 칸 수 = 3 × 5
+# print(zone_week.dtype) # int64 칸에 든 값의 자료형
 
-line = np.array([5, 3, 8])
-print(line.shape, line.ndim) # (3,) 1 쉼표 뒤가 비면 1차원
-
-rows, cols = zone_week.shape # 튜플이라 두 변수로 나눠 받을 수 있다
-print("행", rows, "열", cols)
+# line = np.array([5, 3, 8])
+# print(line.shape, line.ndim) # (3,) 1 쉼표 뒤가 비면 1차원
+# rows, cols = zone_week.shape # 튜플이라 두 변수로 나눠 받을 수 있다
+# print("행", rows, "열", cols)
